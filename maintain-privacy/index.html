@@ -19,11 +19,12 @@
   
 <header class="document-header"><a class="brand" href="/maintain-site/"><img src="/maintain-site/assets/icon.png?v=6889e52f856d" width="36" height="36" alt="">Maintain</a></header>
 <main id="main" class="document-main"><h1>Maintain privacy policy</h1>
-<p>Effective <time datetime="2026-11-27">27 November 2026</time></p>
+<p>Effective <time datetime="2026-12-04">4 December 2026</time></p>
 <p>Maintain is provided by Tristan Thomas. This policy explains how Maintain processes your data to help you stay near your chosen weight.</p>
 
 <h2>Your diary and Apple Health</h2>
 <p>Your food diary, saved foods, goals, weigh-ins, and trend calculations are stored on your iPhone. Maintain works without an account. Device backup settings may apply to local app data.</p>
+<p>Maintain saves your diary and saved foods on your device first. When iCloud is available, Maintain stores a copy in your private iCloud database so the same diary and foods appear on devices signed in to the same Apple Account. Meal photos, drafts, goals and Apple Health imports stay on your device.</p>
 <p>Connecting Apple Health is optional. Depending on your permissions, Maintain can read weight, nutrition, and active and resting energy. It uses these to display trends and compare intake and expenditure. If you enable sharing to Apple Health, Maintain can write logged calories and macros and manual weigh-ins. You can change these permissions in Apple Health.</p>
 
 <h2>Chat with Maintain</h2>
@@ -32,6 +33,7 @@
 
 <h2>Meal estimates and food lookups</h2>
 <p>When you request an online meal estimate or label reading, Maintain sends the description and photos you provide to OpenAI through Cloudflare. If you request an estimate while offline, it can be sent when you reconnect. The app may use public web sources to estimate a food or read a link you share. Online catalogue lookups send the barcode or product search term to Open Food Facts. On-device catalogue lookups use the downloaded database.</p>
+<p>When you request online recipe import or ingredient matching, Maintain may send the recipe link or text, ingredient details, and possible food matches to OpenAI through Cloudflare. You can review the recipe and its nutrition before saving.</p>
 <p>Maintain disables model response storage and keeps request and response logging and caching off in Cloudflare AI Gateway. Under <a href="https://developers.openai.com/api/docs/guides/your-data#data-retention-controls-for-abuse-monitoring">OpenAI’s standard API data controls</a>, OpenAI may keep request and response content in abuse-monitoring logs for up to 30 days, subject to the exceptions described there. The service keeps an estimate result available for 30 minutes so an interrupted request can recover it. It clears expired results through scheduled cleanup. The service keeps usage records and request fingerprints for the current and previous three calendar months. Limited web-search traces, such as search terms, source paths, and outcomes, are kept for 30 days. Installation security records help authenticate requests. Inactive AI installation keys expire after 180 days.</p>
 
 <h2>Public food contributions</h2>
@@ -44,7 +46,7 @@
 <p>Maintain uses the optional Health and AI features with your permission. It uses limited service and feedback data to run, secure, and improve the app and respond to requests. Cloudflare provides hosting, storage, and AI routing, OpenAI processes AI requests, and GitHub hosts this website. These services may process data in other countries under their applicable data protection terms. Maintain does not sell your personal data or use it for advertising or cross-app tracking.</p>
 
 <h2>Data controls and your rights</h2>
-<p>Use <strong>Settings → Reset all data</strong> to clear the local diary and Maintain settings. Records in Apple Health, sent feedback, and contributions already published to Open Food Facts can remain. Manage Apple Health records in Apple Health and contact the developer about sent feedback or other privacy requests.</p>
+<p>Use <strong>Settings → Reset all data</strong> to clear the local diary and Maintain settings. Your synced diary and saved foods can return after setup on the same Apple Account. Records in Apple Health, sent feedback, and contributions already published to Open Food Facts can remain. Manage Apple Health records in Apple Health and contact the developer about sent feedback or other privacy requests.</p>
 <p>You can ask to access, correct, or delete your personal data, and exercise other rights under applicable privacy law. If you are in the UK, you can also raise a concern with the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>.</p>
 
 <h2>Contact</h2>
